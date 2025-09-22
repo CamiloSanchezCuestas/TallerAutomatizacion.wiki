@@ -1,8 +1,4 @@
-# Automatización Industrial – Monitoreo de Niveles en Tanques de Líquidos Químicos
-
-**Autores:**
-- Camilo Sánchez  
-- David Corzo  
+# Automatización y Control de Procesos – Monitoreo de Niveles en Tanques de Líquidos Químicos
 
 Este Wiki documenta el desarrollo de un proyecto de automatización industrial cuyo objetivo es diseñar e implementar un sistema de monitoreo de niveles de líquidos químicos en un tanque, utilizando **CODESYS** para la simulación y **OPENPLC** para la validación con equipos reales.  
 
