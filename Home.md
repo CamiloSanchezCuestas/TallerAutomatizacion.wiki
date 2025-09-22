@@ -4,13 +4,14 @@
 - Camilo Sánchez  
 - David Corzo  
 
-Este proyecto tiene como objetivo diseñar, implementar y validar un sistema de automatización industrial para el monitoreo de niveles en un tanque de líquidos químicos, utilizando **CODESYS** para la simulación, **OPENPLC** para la validación y equipos reales para las pruebas.  
+Este Wiki documenta el desarrollo de un proyecto de automatización industrial cuyo objetivo es diseñar e implementar un sistema de monitoreo de niveles de líquidos químicos en un tanque, utilizando **CODESYS** para la simulación y **OPENPLC** para la validación con equipos reales.  
 
-## Navegación
+## Contenido
 - [Introducción y Objetivos](./Introducción-y-Objetivos)  
-- [Diseño e Implementación en CODESYS](./Task1-CODESYS)  
-- [Validación en OPENPLC y equipos reales](./Task2-OPENPLC)  
-- [Informe y Documentación](./Task3-Informe)  
-- [Video de Demostración](./Task4-Video)  
+- [Marco Teórico](./Marco-Teorico)  
+- [Diseño en CODESYS](./Diseno-CODESYS)  
+- [Validación con OPENPLC](./Validacion-OPENPLC)  
+- [Resultados y Discusión](./Resultados)  
 - [Conclusiones](./Conclusiones)  
+
 
