@@ -7,9 +7,8 @@ Proyecto desarrollado por:
 - **David Corzo**  
 
 Curso: *Automatización y Control de Procesos*  
+Docente: *Juan Manuel Lopez Aranda King*
 Institución: *(Universidad de La Sabana)*
-Docente: *Juan Manuel Lopez Aranda King*  
-
 ---
 
 ## Referencias
