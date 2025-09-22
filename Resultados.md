@@ -1,6 +1,6 @@
 # Resultados y Discusión
 
-## Resultados obtenidos
+### Resultados obtenidos
 - El HMI en CODESYS permitió visualizar y controlar el nivel del tanque químico de forma efectiva.  
 - La validación en OPENPLC confirmó que la lógica implementada es funcional con hardware real.  
 
