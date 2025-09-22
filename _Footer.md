@@ -8,7 +8,7 @@ Proyecto desarrollado por:
 
 Curso: *Automatización y Control de Procesos*  
 Institución: *(Universidad de La Sabana)*
-Docente: Juan Manuel Lopez Aranda King  
+Docente: *Juan Manuel Lopez Aranda King*  
 
 ---
 
