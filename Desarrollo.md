@@ -31,3 +31,7 @@ Figura 2. Visualización de botones y bombillos en CODESYS.
 ### Implementación en OpenPLC
 
 Sección en construcción.
+
+### Validación con dispositivos reales
+
+Foticos del montaje apagado, funcionando, q se yo
