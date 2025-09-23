@@ -26,6 +26,6 @@ La visualización permite interactuar con el sistema usando botones para simular
 
 Figura 2. Visualización de botones y bombillos en CODESYS.
 
-Implementación en OpenPLC
+### Implementación en OpenPLC
 
 Sección en construcción.
