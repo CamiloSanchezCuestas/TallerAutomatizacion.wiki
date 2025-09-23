@@ -1,3 +1,5 @@
+# Diseño, Implementación y Validación
+
 Para el diseño del sistema se utilizó CODESYS, donde se desarrolló el diagrama en Ladder y se construyó una visualización que permite simular el comportamiento del sistema con botones y luces indicadoras.
 
 El diseño en Ladder define los diferentes estados del tanque a partir de las señales de los sensores (B1, B2, B3) y las condiciones de error (H5). Se estructuró en dos partes principales:
