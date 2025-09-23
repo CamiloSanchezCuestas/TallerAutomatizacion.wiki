@@ -23,6 +23,7 @@ Figura 1. Diagrama Ladder en CODESYS.
 
 La visualización permite interactuar con el sistema usando botones para simular los sensores (B1, B2, B3) y luces indicadoras para mostrar el estado del tanque y los errores detectados.
 ![Wiki2](https://github.com/user-attachments/assets/ecc1e925-e62b-4a93-bb7f-e05aba3053bd)
+
 Figura 2. Visualización de botones y bombillos en CODESYS.
 
 Implementación en OpenPLC
