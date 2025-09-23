@@ -12,8 +12,7 @@ Institución: *(Universidad de La Sabana)*
 
 ## Referencias
 
-- CODESYS – [https://www.codesys.com](https://www.codesys.com)  
-- OpenPLC – [http://www.openplcproject.com](http://www.openplcproject.com)  
+- Material de estudio proporcionado por docente Juan Manuel Aranda López King para el curso de Automatización y Control de Procesos 2025-2
 
 ---
 
