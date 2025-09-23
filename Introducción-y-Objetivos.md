@@ -7,6 +7,5 @@ Este proyecto se centra en el diseño de un **HMI (Human-Machine Interface)** en
 ### Objetivos
 - Diseñar un HMI en CODESYS para monitorear los niveles de un tanque químico.  
 - Implementar el control lógico necesario para la simulación del proceso.  
-- Validar el sistema en OPENPLC y equipos reales.  
-- Documentar todo el proceso en formato Wiki.  
+- Validar el sistema en OPENPLC y equipos reales.    
 
