@@ -5,7 +5,7 @@ Este Wiki documenta el desarrollo de un proyecto de automatización industrial c
 ## Contenido
 - [Introducción y Objetivos](./Introducción-y-Objetivos)  
 - [Marco Teórico](./Marco-Teorico)  
-- [Desarrollo](./Desarrollo)  
+- [Diseño, Implementación y Validación](./Desarrollo)  
 - [Resultados y Discusión](./Resultados)  
 - [Conclusiones](./Conclusiones)  
 
