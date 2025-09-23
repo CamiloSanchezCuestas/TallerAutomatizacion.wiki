@@ -1,0 +1,30 @@
+Para el diseño del sistema se utilizó CODESYS, donde se desarrolló el diagrama en Ladder y se construyó una visualización que permite simular el comportamiento del sistema con botones y luces indicadoras.
+
+El diseño en Ladder define los diferentes estados del tanque a partir de las señales de los sensores (B1, B2, B3) y las condiciones de error (H5). Se estructuró en dos partes principales:
+
+1. Gestión de errores:
+En la parte inferior del programa se definieron todos los casos de error en ramas paralelas. Esto asegura que, independientemente del estado de los sensores, si se cumple alguna condición de fallo se activa la señal H5 (Error).
+
+2. Secuencia escalonada de llenado:
+En la parte superior se diseñó el comportamiento normal del sistema.
+
+* Si B1 está encendido, B2 apagado y no existe error (H5 = 0), se activa la salida H2 (Nivel demasiado bajo).
+* Si B1 y B2 están encendidos, pero B3 apagado y no existe error, se activa la salida H1 (Nivel correcto).
+* Si B1, B2 y B3 están encendidos y no existe error, se activa H3 (Nivel demasiado alto).
+* Si B1 está apagado y no hay error, se activa H4 (Tanque vacío).
+
+Este diseño escalonado asegura que el sistema no pueda avanzar de un nivel al siguiente sin cumplir el orden lógico correcto. Además, incluye un botón de inicio (Start) que habilita todo el proceso: si está apagado, ninguna condición del sistema se ejecuta.
+
+### Diagrama Ladder en CODESYS
+![Wiki1](https://github.com/user-attachments/assets/db3357d1-3c25-4a00-a93a-1c3eddca55e4)
+Figura 1. Diagrama Ladder en CODESYS.
+
+### Visualización en CODESYS
+
+La visualización permite interactuar con el sistema usando botones para simular los sensores (B1, B2, B3) y luces indicadoras para mostrar el estado del tanque y los errores detectados.
+![Wiki2](https://github.com/user-attachments/assets/ecc1e925-e62b-4a93-bb7f-e05aba3053bd)
+Figura 2. Visualización de botones y bombillos en CODESYS.
+
+Implementación en OpenPLC
+
+Sección en construcción.
