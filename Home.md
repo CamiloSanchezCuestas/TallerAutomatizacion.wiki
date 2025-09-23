@@ -5,8 +5,7 @@ Este Wiki documenta el desarrollo de un proyecto de automatización industrial c
 ## Contenido
 - [Introducción y Objetivos](./Introducción-y-Objetivos)  
 - [Marco Teórico](./Marco-Teorico)  
-- [Diseño en CODESYS](./Diseno-CODESYS)  
-- [Validación con OPENPLC](./Validacion-OPENPLC)  
+- [Desarrollo](./Desarrollo)  
 - [Resultados y Discusión](./Resultados)  
 - [Conclusiones](./Conclusiones)  
 
