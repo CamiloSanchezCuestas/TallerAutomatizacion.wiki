@@ -1,4 +1,3 @@
-# Diseño, Implementación y Validación
 
 ## Lógica de control
 El sistema de monitoreo se basa en un **circuito lógico combinacional** que define el comportamiento de bombas, válvulas y alarmas según los niveles del tanque químico.  
