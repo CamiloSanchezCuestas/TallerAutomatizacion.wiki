@@ -1,4 +1,3 @@
-# Introducción y Objetivos
 
 ### Introducción
 La automatización industrial juega un papel esencial en la optimización de procesos, mejorando la eficiencia y reduciendo riesgos. Una de sus aplicaciones clave es el **monitoreo de niveles de líquidos en tanques químicos**, donde se requiere precisión y seguridad.  
