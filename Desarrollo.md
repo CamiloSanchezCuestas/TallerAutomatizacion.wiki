@@ -30,7 +30,14 @@ Figura 2. Visualización de botones y bombillos en CODESYS.
 
 ### Implementación en OpenPLC
 
-Sección en construcción.
+Posteriormente, se trasladó la lógica desarrollada en CODESYS hacia OpenPLC, manteniendo la misma estructura escalonada del sistema. La principal diferencia es la inclusión de un relay adicional para el error (relayH5), el cual permite controlar de forma independiente la señal de fallo (H5).
+
+Además, OpenPLC requiere asignar direcciones físicas a las entradas y salidas, lo que se realiza en la columna Location. Para este caso, se trabajó con un Arduino UNO R3 como dispositivo objetivo, siguiendo las pautas de direccionamiento descritas en la documentación oficial de OpenPLC:
+[OpenPLC – Physical Addressing](https://autonomylogic.com/docs/2-4-physical-addressing).
+
+En la siguiente imagen se observa tanto la tabla de asignaciones de variables como el diagrama Ladder implementado en OpenPLC:
+![Wiki3](https://github.com/user-attachments/assets/ca11318e-2f4e-4cf8-9719-b15abb62f80d)
+Figura 3. Asignación de entradas/salidas y lógica en OpenPLC.
 
 ### Validación con dispositivos reales
 
