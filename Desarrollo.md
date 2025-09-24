@@ -1,36 +1,40 @@
 # Diseño, Implementación y Validación
 
-Para el diseño del sistema se utilizó CODESYS, donde se desarrolló el diagrama en Ladder y se construyó una visualización que permite simular el comportamiento del sistema con botones y luces indicadoras.
+Para el diseño del sistema se utilizó **CODESYS**, donde se desarrolló el diagrama en Ladder y se construyó una visualización que permite simular el comportamiento del sistema con botones y luces indicadoras.
+
+Antes de realizar el diagrama Ladder, se construyó una **tabla de verdad** que define la relación entre los sensores de nivel (B1, B2, B3) y las salidas del sistema (H1–H5). Esta tabla permitió organizar los estados posibles del tanque, identificar las condiciones normales de operación y separar los casos de error. De esta forma, se garantizó que el diseño posterior en Ladder siguiera una lógica coherente y completa.
+
+![Imagen de WhatsApp 2025-09-24 a las 10 36 56_1f4262da](https://github.com/user-attachments/assets/6e5adeec-58a3-411b-926d-dfb5c454835e)  
+**Figura 0.** Tabla de verdad utilizada como base para el diseño del sistema.
 
 El diseño en Ladder define los diferentes estados del tanque a partir de las señales de los sensores (B1, B2, B3) y las condiciones de error (H5). Se estructuró en dos partes principales:
 
-1. Gestión de errores:
+1. **Gestión de errores:**  
 En la parte inferior del programa se definieron todos los casos de error en ramas paralelas. Esto asegura que, independientemente del estado de los sensores, si se cumple alguna condición de fallo se activa la señal H5 (Error).
 
-2. Secuencia escalonada de llenado:
-En la parte superior se diseñó el comportamiento normal del sistema.
+2. **Secuencia escalonada de llenado:**  
+En la parte superior se diseñó el comportamiento normal del sistema.  
+* Si B1 está encendido, B2 apagado y no existe error (H5 = 0), se activa la salida H2 (Nivel demasiado bajo).  
+* Si B1 y B2 están encendidos, pero B3 apagado y no existe error, se activa la salida H1 (Nivel correcto).  
+* Si B1, B2 y B3 están encendidos y no existe error, se activa H3 (Nivel demasiado alto).  
+* Si B1 está apagado y no hay error, se activa H4 (Tanque vacío).  
 
-* Si B1 está encendido, B2 apagado y no existe error (H5 = 0), se activa la salida H2 (Nivel demasiado bajo).
-* Si B1 y B2 están encendidos, pero B3 apagado y no existe error, se activa la salida H1 (Nivel correcto).
-* Si B1, B2 y B3 están encendidos y no existe error, se activa H3 (Nivel demasiado alto).
-* Si B1 está apagado y no hay error, se activa H4 (Tanque vacío).
-
-Este diseño escalonado asegura que el sistema no pueda avanzar de un nivel al siguiente sin cumplir el orden lógico correcto. Además, incluye un botón de inicio (Start) que habilita todo el proceso: si está apagado, ninguna condición del sistema se ejecuta.
+Este diseño escalonado asegura que el sistema no pueda avanzar de un nivel al siguiente sin cumplir el orden lógico correcto. Además, incluye un botón de inicio (**Start**) que habilita todo el proceso: si está apagado, ninguna condición del sistema se ejecuta.
 
 ### Diagrama Ladder en CODESYS
-![Wiki1](https://github.com/user-attachments/assets/db3357d1-3c25-4a00-a93a-1c3eddca55e4)
-Figura 1. Diagrama Ladder en CODESYS.
+![Wiki1](https://github.com/user-attachments/assets/db3357d1-3c25-4a00-a93a-1c3eddca55e4)  
+**Figura 1.** Diagrama Ladder en CODESYS.
 
 ### Visualización en CODESYS
+La visualización permite interactuar con el sistema usando botones para simular los sensores (B1, B2, B3) y luces indicadoras para mostrar el estado del tanque y los errores detectados.  
 
-La visualización permite interactuar con el sistema usando botones para simular los sensores (B1, B2, B3) y luces indicadoras para mostrar el estado del tanque y los errores detectados.
-![Wiki2](https://github.com/user-attachments/assets/ecc1e925-e62b-4a93-bb7f-e05aba3053bd)
+![Wiki2](https://github.com/user-attachments/assets/ecc1e925-e62b-4a93-bb7f-e05aba3053bd)  
+**Figura 2.** Visualización de botones y bombillos en CODESYS.
 
-Figura 2. Visualización de botones y bombillos en CODESYS.
 
 ### Implementación en OpenPLC
 
-Posteriormente, se trasladó la lógica desarrollada en CODESYS hacia OpenPLC, manteniendo la misma estructura escalonada del sistema. La principal diferencia es la inclusión de un relay adicional para el error (relayH5), el cual permite controlar de forma independiente la señal de fallo (H5).
+Posteriormente, se trasladó la lógica desarrollada en CODESYS hacia OpenPLC, manteniendo la misma estructura escalonada del sistema. Existen varias diferencias respecto a la lógica desarrollada en CODESYS. Una de ellas es la inclusión de un relay adicional para el error (relayH5), el cual permite controlar de forma independiente la señal de fallo (H5). La otra consiste en que al no contar con 4 salidas para el Arduino, al no poder asignar una salida independiente para la señal de fallo (H5), lo que se hace en ese caso es que cuando se presenta un caso de error, se encienden todos los LEDs para exponer que se presentó un caso de error.
 
 Además, OpenPLC requiere asignar direcciones físicas a las entradas y salidas, lo que se realiza en la columna Location. Para este caso, se trabajó con un Arduino UNO R3 como dispositivo objetivo, siguiendo las pautas de direccionamiento descritas en la documentación oficial de OpenPLC:
 [OpenPLC – Physical Addressing](https://autonomylogic.com/docs/2-4-physical-addressing).
