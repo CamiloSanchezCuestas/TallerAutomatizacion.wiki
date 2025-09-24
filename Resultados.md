@@ -1,4 +1,4 @@
-# Resultados y Discusión
+# Resultados y Conclusiones
 
 ### Resultados obtenidos
 - El HMI en CODESYS permitió visualizar y controlar el nivel del tanque químico de forma efectiva.  
