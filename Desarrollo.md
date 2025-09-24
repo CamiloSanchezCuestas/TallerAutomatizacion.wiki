@@ -49,7 +49,7 @@ Para comprobar el correcto funcionamiento del desarrollo, se realizó el montaje
 
 Una vez terminado el montaje, se cargó en el Arduino el programa generado en OpenPLC con la lógica ladder diseñada previamente. De esta forma, el hardware replicó el comportamiento esperado en la simulación.
 
-Finalmente, se realizaron diferentes pruebas activando y desactivando las entradas desde el DIP switch. Se verificó que los LEDs respondieran correctamente en cada escenario: tanque vacío, nivel bajo, nivel correcto, nivel alto y condición de error. Con esto se confirmó que la lógica funciona de manera adecuada no solo en el entorno de simulación, sino también en la implementación física.
+Finalmente, se realizaron diferentes pruebas activando y desactivando las entradas desde el DIP switch. Se verificó que los LEDs respondieran correctamente en cada escenario: tanque vacío, nivel bajo, nivel correcto, nivel alto y condición de error (todos los LEDs apagados). Con esto se confirmó que la lógica funciona de manera adecuada no solo en el entorno de simulación, sino también en la implementación física.
 
 ![MONTAJE1](https://github.com/user-attachments/assets/7a4ff127-59f3-46fa-9b41-fd9da43efd69)
 
