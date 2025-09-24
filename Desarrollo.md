@@ -41,8 +41,6 @@ Figura 3. Asignación de entradas/salidas y lógica en OpenPLC.
 
 ### Validación con dispositivos reales
 
-# Validación en dispositivos reales
-
 Para comprobar el correcto funcionamiento del desarrollo, se realizó el montaje en un **Arduino UNO R3** utilizando una protoboard, un DIP switch para simular los sensores de nivel y LEDs para representar las salidas. El cableado se hizo siguiendo las direcciones físicas asignadas previamente en OpenPLC, cuidando cada conexión para evitar errores en la prueba.
 
 Una vez terminado el montaje, se cargó en el Arduino el programa generado en OpenPLC con la lógica ladder diseñada previamente. De esta forma, el hardware replicó el comportamiento esperado en la simulación.
