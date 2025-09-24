@@ -52,9 +52,11 @@ Una vez terminado el montaje, se cargó en el Arduino el programa generado en Op
 Finalmente, se realizaron diferentes pruebas activando y desactivando las entradas desde el DIP switch. Se verificó que los LEDs respondieran correctamente en cada escenario: tanque vacío, nivel bajo, nivel correcto, nivel alto y condición de error. Con esto se confirmó que la lógica funciona de manera adecuada no solo en el entorno de simulación, sino también en la implementación física.
 
 ![MONTAJE1](https://github.com/user-attachments/assets/7a4ff127-59f3-46fa-9b41-fd9da43efd69)
+
 **Figura 4.** Montaje realizado en protoboard antes de la validación.
 
-![MONTAJE1](https://github.com/user-attachments/assets/f44adb6f-054f-4aed-90b5-85de67f20cf3)
+![MONTAJE2](https://github.com/user-attachments/assets/d0205719-77c8-4920-8f60-fc888a688022)
+
 **Figura 5.** Montaje en funcionamiento con las salidas activas según las pruebas.
 
 
