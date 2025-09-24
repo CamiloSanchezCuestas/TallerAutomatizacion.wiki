@@ -8,10 +8,9 @@ En términos de resultados, se alcanzó el objetivo de implementar un sistema fu
 
 Las conclusiones principales de este trabajo son:
 
-1. La lógica desarrollada en OpenPLC no solo fue válida en la simulación, sino que también pudo trasladarse a un entorno físico sin necesidad de realizar modificaciones significativas.  
-2. La integración del relay adicional para el estado de error garantizó que el sistema contemplara escenarios excepcionales, reforzando la confiabilidad del diseño.  
-3. El proceso de cableado y montaje en protoboard evidenció la importancia de una planeación cuidadosa en la asignación de direcciones físicas y en la documentación del proyecto, ya que esto evitó errores en la validación final.  
-4. Se demostró que un montaje sencillo con recursos limitados puede servir como plataforma de pruebas efectiva para validar sistemas de control, lo cual es especialmente útil en contextos educativos y de prototipado.  
+1. La lógica desarrollada en OpenPLC no solo fue válida en la simulación, sino que también pudo trasladarse a un entorno físico sin necesidad de realizar modificaciones significativas.   
+2. El proceso de cableado y montaje en protoboard evidenció la importancia de una planeación cuidadosa en la asignación de direcciones físicas y en la documentación del proyecto, ya que esto evitó errores en la validación final.  
+3. Se demostró que un montaje sencillo con recursos limitados puede servir como plataforma de pruebas efectiva para validar sistemas de control, lo cual es especialmente útil en contextos educativos y de prototipado.  
 
 En conclusión, el proyecto cumplió con todos los objetivos trazados inicialmente: se diseñó, se implementó y se validó un sistema de control de nivel de líquidos, garantizando la funcionalidad tanto en simulación como en hardware real. El trabajo realizado no solo refuerza los conocimientos en lógica de control y programación de PLCs, sino que también demuestra el valor de las herramientas de código abierto como OpenPLC para el desarrollo de aplicaciones prácticas y escalables.
 
