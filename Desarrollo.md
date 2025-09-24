@@ -40,7 +40,7 @@ Además, OpenPLC requiere asignar direcciones físicas a las entradas y salidas,
 [OpenPLC – Physical Addressing](https://autonomylogic.com/docs/2-4-physical-addressing).
 
 En la siguiente imagen se observa tanto la tabla de asignaciones de variables como el diagrama Ladder implementado en OpenPLC:
-![Wiki3](https://github.com/user-attachments/assets/ca11318e-2f4e-4cf8-9719-b15abb62f80d)
+<img width="1166" height="557" alt="OPENPLC foto" src="https://github.com/user-attachments/assets/89ee51b0-6b23-41e7-aae5-4d0143b00f2c" />
 Figura 3. Asignación de entradas/salidas y lógica en OpenPLC.
 
 ### Validación con dispositivos reales
@@ -51,10 +51,10 @@ Una vez terminado el montaje, se cargó en el Arduino el programa generado en Op
 
 Finalmente, se realizaron diferentes pruebas activando y desactivando las entradas desde el DIP switch. Se verificó que los LEDs respondieran correctamente en cada escenario: tanque vacío, nivel bajo, nivel correcto, nivel alto y condición de error. Con esto se confirmó que la lógica funciona de manera adecuada no solo en el entorno de simulación, sino también en la implementación física.
 
-Foto montado sin funcionar  
+![MONTAJE1](https://github.com/user-attachments/assets/7a4ff127-59f3-46fa-9b41-fd9da43efd69)
 **Figura 4.** Montaje realizado en protoboard antes de la validación.
 
-Foto funcionando  
+![MONTAJE1](https://github.com/user-attachments/assets/f44adb6f-054f-4aed-90b5-85de67f20cf3)
 **Figura 5.** Montaje en funcionamiento con las salidas activas según las pruebas.
 
 
