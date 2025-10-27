@@ -1,6 +1,13 @@
 # Contenido
 
-- [Página Principal](./Home)
-- [Introducción y Objetivos](./Introducción-y-Objetivos)
-- [Diseño, Implementación y Validación](./Desarrollo)
-- [Resultados y Discusión](./Resultados)
+- [Home](./Home)
+- [Contexto](./Contexto)
+- [Diseño del sistema](./Diseño)
+- [Implementación](./Implementación)
+- [Integración IoT](./Integración)
+- [Resultados y pruebas](./Resultados)
+- [Diagrama de Actividades](./Diagrama)
+- [Documentación del Código](./Documentación)
+- [Conclusiones](./Conclusiones)
+
+
